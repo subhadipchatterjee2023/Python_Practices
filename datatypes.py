@@ -23,3 +23,10 @@ print(type(b4))
 b5 = {1,4,7,26,108,'Subhadip'}
 print(b5)
 print(type(b5))
+
+# Binary
+# bytes, bytearray, memoryview
+byte1 = b"Hello"
+print(byte1)
+print(type(byte1))
+
